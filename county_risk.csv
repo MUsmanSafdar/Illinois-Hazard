@@ -1,0 +1,13 @@
+county,region,hazard,risk_score,risk_level,svi_score
+Cook,Northeast,Flooding,4.8,Very High,0.82
+DuPage,Northeast,Flooding,3.9,High,0.45
+Will,Northeast,Flooding,4.1,High,0.51
+Sangamon,Central,Flooding,3.4,Medium,0.48
+Jackson,Southern,Flooding,4.3,High,0.71
+Alexander,Southern,Flooding,4.6,Very High,0.88
+Cook,Northeast,Heat Wave,4.7,Very High,0.82
+DuPage,Northeast,Heat Wave,3.8,High,0.45
+Will,Northeast,Heat Wave,4.0,High,0.51
+Sangamon,Central,Heat Wave,3.9,High,0.48
+Jackson,Southern,Heat Wave,4.1,High,0.71
+Alexander,Southern,Heat Wave,4.4,Very High,0.88
